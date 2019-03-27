@@ -1,10 +1,10 @@
 * [Home](https://github.com/Airwarfare/ExtRedis/wiki)
 * [API Overview](https://github.com/Airwarfare/ExtRedis/wiki/API-Overview) 
     * [Strings](https://github.com/Airwarfare/ExtRedis/wiki/Strings)
-    * Lists
-    * Sets
-    * SortedSets
-    * Hashes
-    * Hyperlog
-    * Misc
+    * [Lists](https://github.com/Airwarfare/ExtRedis/wiki/Lists)
+    * [Sets](https://github.com/Airwarfare/ExtRedis/wiki/Sets)
+    * [Sorted Sets](https://github.com/Airwarfare/ExtRedis/wiki/Sorted-Sets)
+    * [Hashes](https://github.com/Airwarfare/ExtRedis/wiki/Hashes)
+    * [Hyperlog](https://github.com/Airwarfare/ExtRedis/wiki/Hyperlog)
+    * [Misc](https://github.com/Airwarfare/ExtRedis/wiki/Misc)
 * [Quick Start](https://github.com/Airwarfare/ExtRedis/wiki/Quick-Start)
