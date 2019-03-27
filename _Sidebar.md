@@ -1,5 +1,6 @@
 * [Home](https://github.com/Airwarfare/ExtRedis/wiki)
 * [API Overview](https://github.com/Airwarfare/ExtRedis/wiki/API-Overview) 
+    * [General](https://github.com/Airwarfare/ExtRedis/wiki/General)
     * [Strings](https://github.com/Airwarfare/ExtRedis/wiki/Strings)
     * [Lists](https://github.com/Airwarfare/ExtRedis/wiki/Lists)
     * [Sets](https://github.com/Airwarfare/ExtRedis/wiki/Sets)
